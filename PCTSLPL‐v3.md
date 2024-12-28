@@ -1,3 +1,6 @@
+**The license is under development and has no specific application.**
+
+
 ```md
 ### License Paper.CTS Labs Public License (PCTSLPL v3)
 
